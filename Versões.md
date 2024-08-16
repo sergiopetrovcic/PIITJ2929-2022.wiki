@@ -1,7 +1,7 @@
 Abaixo estão todas as atualizações realizadas durante o projeto.
 
 # Pendências
-* Criar scripts, câmeras
+* Criar scripts, câmeras, avião sobrevoando.
 
 # Versão 0.1
 * Criação da planta baixa do Complexo Portuário do Pecém no software Autodesk AutoCAD;
