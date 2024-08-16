@@ -1,0 +1,11 @@
+Abaixo estão todas as atualizações realizadas durante o projeto.
+
+# Versão 0.1
+* Criação da planta baixa do Complexo Portuário do Pecém no software Autodesk AutoCAD;
+* Criação do modelo 3D do Complexo Portuário do Pecém no software Autodesk 3DS Max;
+* Importação do modelo 3D do Complexo Portuário do Pecém no software Unity;
+* Importação do modelo 3D do Ship to Shore no software Unity;
+* Criação do modelo 3D dos trilhos do Ship to Shore no software Unity;
+* Importação do modelo 3D do Maersk Herrera no software Unity;
+* Importação do modelo 3D da Reach Stacker no software Unity;
+* Importação do modelo 3D do Terminal Tractor no software Unity.
