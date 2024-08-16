@@ -17,3 +17,10 @@ Abaixo estão todas as atualizações realizadas durante o projeto.
 ## Script
 * Implementado script [Sun.cs] (https://gist.github.com/paulhayes/54a7aa2ee3cccad4d37bb65977eb19e2) de posição do sol. Alterado o código [light.intensity = Mathf.InverseLerp(-12, 0, angles.x);] para [light.intensity = Mathf.InverseLerp(-12, 0, angles.x) * 200000;].
 * Implementado script Player.sc com movimentação básica (WASD ou setas e _left shift_) juntamente com movimentação do mouse.
+## Interface de usuário
+* Implementada interface básica com o mínimo necessário para informar o usuário como se movimentar e sair do simulador.
+## Bugs conhecidos
+* Material dos personagens não foram importados corretamente (rosa).
+* Movimentação do mouse faz o player girar em torno do eixo Z.
+* Não há colisores.
+* Qualidade dos modelos 3D precisam ser ajustada.
