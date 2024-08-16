@@ -24,3 +24,4 @@ Abaixo estão todas as atualizações realizadas durante o projeto.
 * Movimentação do mouse faz o player girar em torno do eixo Z.
 * Não há colisores.
 * Qualidade dos modelos 3D precisam ser ajustada.
+* Objetos não estão sobre influência da física.
