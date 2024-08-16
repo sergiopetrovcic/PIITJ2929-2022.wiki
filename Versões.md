@@ -13,3 +13,5 @@ Abaixo estão todas as atualizações realizadas durante o projeto.
 * Importação do modelo 3D da Reach Stacker no software Unity;
 * Importação do modelo 3D do Terminal Tractor no software Unity;
 * Importação de modelos 3D de personagens [City People Lite](https://assetstore.unity.com/packages/3d/characters/city-people-lite-260446).
+## Script
+* Implementado [script](https://gist.github.com/paulhayes/54a7aa2ee3cccad4d37bb65977eb19e2) de posição do sol. Alterado o código [light.intensity = Mathf.InverseLerp(-12, 0, angles.x);] para [light.intensity = Mathf.InverseLerp(-12, 0, angles.x) * 500;].
