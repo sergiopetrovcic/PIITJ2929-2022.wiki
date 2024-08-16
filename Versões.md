@@ -11,4 +11,5 @@ Abaixo estão todas as atualizações realizadas durante o projeto.
 * Criação do modelo 3D dos trilhos do Ship to Shore no software Unity;
 * Importação do modelo 3D do Maersk Herrera no software Unity;
 * Importação do modelo 3D da Reach Stacker no software Unity;
-* Importação do modelo 3D do Terminal Tractor no software Unity.
+* Importação do modelo 3D do Terminal Tractor no software Unity;
+* Importação de modelos 3D de personagens [City People Lite](https://assetstore.unity.com/packages/3d/characters/city-people-lite-260446).
