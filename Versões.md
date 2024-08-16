@@ -13,3 +13,4 @@ Abaixo estão todas as atualizações realizadas durante o projeto.
 * Importação do modelo 3D da Reach Stacker no software Unity;
 * Importação do modelo 3D do Terminal Tractor no software Unity;
 * Importação de modelos 3D de personagens [City People Lite](https://assetstore.unity.com/packages/3d/characters/city-people-lite-260446).
+* Importação de sons [Free Cinematic Sound Effects](https://assetstore.unity.com/packages/audio/sound-fx/free-cinematic-sound-effects-224972).
