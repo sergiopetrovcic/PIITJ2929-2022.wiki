@@ -3,20 +3,22 @@ Abaixo estão todas as atualizações realizadas durante o projeto.
 # Pendências
 * Criar scripts, câmeras, avião sobrevoando.
 ## Modelos
-* Maersk Herrera: alterar pivot do ruder.
-* Maersk Herrera: alterar pivot do propeller.
+* Maersk Herrera: alterar pivot do _ruder_.
+* Maersk Herrera: alterar pivot do _propeller_.
 * Maersk Herrera: alterar pivot dos radares.
 * Maersk Herrera: desatachar trilho da cadeira.
 * Maersk Herrera: centralizar base da cadeira no trilho.
+## Scripts
+* Alterar movimento do mouse no script **Camera.cs** de _bool_ para _flag_;
 
 # Versão 0.11 - Release date: 
 ## Modelos
 * Importação do modelo 3D do Maersk Herrera (Maersk_Herrera_Standard_v005) no software Unity.
 ## Script
-* Implementado script PlayerShip.sc com movimentação básica (W) usando a física.
-* Implementado script Radar.sc para rotação dos radares.
-* Implementado script Seat.sc para translação e rotação das cadeiras.
-* Implementado script FitToWaterSurface.sc para flutuação do navio.
+* Implementado script **PlayerShip.sc** com movimentação básica (W) usando a física.
+* Implementado script **Radar.sc** para rotação dos radares.
+* Implementado script **Seat.sc** para translação e rotação das cadeiras.
+* Implementado script **FitToWaterSurface.sc** para flutuação do navio.
 
 # Versão 0.1 - Release date: 2024-08-16
 ## Modelos
