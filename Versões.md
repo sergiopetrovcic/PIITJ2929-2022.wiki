@@ -8,6 +8,7 @@ Abaixo estão todas as atualizações realizadas durante o projeto.
 * Maersk Herrera: alterar pivot dos radares.
 * Maersk Herrera: desatachar trilho da cadeira.
 * Maersk Herrera: centralizar base da cadeira no trilho.
+* Maersk Herrera: [duplicar casco do navio e inverter normal da cópia](https://polycount.com/discussion/94502/double-normals-3ds-max)
 ## Scripts
 * Alterar movimento do mouse no script **Camera.cs** de _bool_ para _flag_;
 
