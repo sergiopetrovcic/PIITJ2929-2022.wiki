@@ -13,8 +13,9 @@ Abaixo estão todas as atualizações realizadas durante o projeto.
 * Importação do modelo 3D do Maersk Herrera (Maersk_Herrera_Standard_v005) no software Unity.
 ## Script
 * Implementado script PlayerShip.sc com movimentação básica (W) usando a física.
-* Implementado script InstrumentationRadar.sc para rotação dos radares.
-* Implementado script CabSeat.sc para translação e rotação das cadeiras.
+* Implementado script Radar.sc para rotação dos radares.
+* Implementado script Seat.sc para translação e rotação das cadeiras.
+* Implementado script FitToWaterSurface.sc para flutuação do navio.
 
 # Versão 0.1 - Release date: 2024-08-16
 ## Modelos
