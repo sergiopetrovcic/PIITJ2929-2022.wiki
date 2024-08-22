@@ -20,7 +20,8 @@ Abaixo estão todas as atualizações realizadas durante o projeto.
 * Implementado script **Seat.sc** para translação e rotação das cadeiras.
 * Implementado script **FitToWaterSurface.sc** para flutuação do navio.
 * Alterado script **Player.sc** com remoção do movimentação do mouse.
-* Implementado script **Camera.sc** com movimentação do mouse.
+* Implementado script **Camera.sc** com movimentação do mouse e raytrace do cursor do mouse.
+* Implementado script **Hit.sc** que executa por alguns segundos uma função.
 
 # Versão 0.1 - Release date: 2024-08-16
 ## Modelos
