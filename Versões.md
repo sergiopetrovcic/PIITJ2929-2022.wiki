@@ -2,6 +2,9 @@ Abaixo estão todas as atualizações realizadas durante o projeto.
 
 # Pendências
 * Criar scripts, câmeras, avião sobrevoando.
+## Modelos
+* Maersk Herrera: alterar pivot do ruder.
+* Maersk Herrera: alterar pivot do propeller.
 
 # Versão 0.11 - Release date: 
 ## Modelos
