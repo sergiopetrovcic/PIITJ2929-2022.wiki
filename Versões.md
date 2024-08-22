@@ -19,6 +19,8 @@ Abaixo estão todas as atualizações realizadas durante o projeto.
 * Implementado script **Radar.sc** para rotação dos radares.
 * Implementado script **Seat.sc** para translação e rotação das cadeiras.
 * Implementado script **FitToWaterSurface.sc** para flutuação do navio.
+* Alterado script **Player.sc** com remoção do movimentação do mouse.
+* Implementado script **Camera.sc** com movimentação do mouse.
 
 # Versão 0.1 - Release date: 2024-08-16
 ## Modelos
@@ -33,7 +35,7 @@ Abaixo estão todas as atualizações realizadas durante o projeto.
 * Importação de modelos 3D de personagens [City People Lite](https://assetstore.unity.com/packages/3d/characters/city-people-lite-260446).
 ## Script
 * Implementado script [Sun.cs] (https://gist.github.com/paulhayes/54a7aa2ee3cccad4d37bb65977eb19e2) de posição do sol. Alterado o código [light.intensity = Mathf.InverseLerp(-12, 0, angles.x);] para [light.intensity = Mathf.InverseLerp(-12, 0, angles.x) * 200000;].
-* Implementado script Player.sc com movimentação básica (WASD ou setas e _left shift_) juntamente com movimentação do mouse.
+* Implementado script **Player.sc** com movimentação básica (WASD ou setas e _left shift_) juntamente com movimentação do mouse.
 ## Interface de usuário
 * Implementada interface básica com o mínimo necessário para informar o usuário como se movimentar e sair do simulador.
 ## Bugs conhecidos
