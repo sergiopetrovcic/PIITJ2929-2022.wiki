@@ -3,13 +3,13 @@ Abaixo estão todas as atualizações realizadas durante o projeto.
 # Pendências
 * Criar scripts, câmeras, avião sobrevoando.
 
-# Versão 0.11
+# Versão 0.11 - Release date: 
 ## Modelos
 * Importação do modelo 3D do Maersk Herrera (Maersk_Herrera_Standard_v005) no software Unity.
 ## Script
 * Implementado script PlayerShip.sc com movimentação básica (W) usando a física.
 
-# Versão 0.1
+# Versão 0.1 - Release date: 2024-08-16
 ## Modelos
 * Criação da planta baixa do Complexo Portuário do Pecém no software Autodesk AutoCAD.
 * Criação do modelo 3D do Complexo Portuário do Pecém no software Autodesk 3DS Max.
