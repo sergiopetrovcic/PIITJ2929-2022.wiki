@@ -5,6 +5,7 @@ Abaixo estão todas as atualizações realizadas durante o projeto.
 ## Modelos
 * Maersk Herrera: alterar pivot do ruder.
 * Maersk Herrera: alterar pivot do propeller.
+* Maersk Herrera: alterar pivot dos radares.
 
 # Versão 0.11 - Release date: 
 ## Modelos
