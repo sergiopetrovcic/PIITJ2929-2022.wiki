@@ -25,6 +25,7 @@ Abaixo estão todas as atualizações realizadas durante o projeto.
 * Alterado script **Player.sc** com remoção do movimentação do mouse.
 * Implementado script **Camera.sc** com movimentação do mouse e raytrace do cursor do mouse.
 * Implementado script **Hit.sc** que executa por alguns segundos uma função.
+* Implementado script **GlobalSettings.sc** que executa a configuração geral do simulador.
 
 # Versão 0.1 - Release date: 2024-08-16
 ## Modelos
