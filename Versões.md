@@ -7,6 +7,7 @@ Abaixo estão todas as atualizações realizadas durante o projeto.
 * Maersk Herrera: alterar pivot do _propeller_.
 * Maersk Herrera: alterar pivot dos radares.
 * Maersk Herrera: alterar pivot dos botões do painel.
+* Maersk Herrera: alterar pivot dos _gate_guides_.
 * Maersk Herrera: desatachar trilho da cadeira.
 * Maersk Herrera: centralizar base da cadeira no trilho.
 * Maersk Herrera: _thruster_ tem que ser filho de _gate guides_.
